@@ -1,0 +1,24 @@
+{
+  "suggest.noselect": true,
+  "hover.floatConfig": {
+    "maxWidth": 140
+  },
+  "diagnostic.displayByAle": true,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "codeLens.enable": true,
+  "languageserver": {
+    "solidity": {
+      "command": "/opt/homebrew/bin/solc",
+      "args": ["--lsp"],
+      "rootPatterns": [".git/"],
+      "filetypes": ["solidity"]
+    }
+  },
+  "yaml.schemaStore.enable": true,
+  "tsserver.useLocalTsdk": true,
+  "tailwindCSS.experimental.classRegex": [
+    ["(?:tw|clsx|cn|cx)\\(([^;]*)[\\);]", "[`'\"`]([^'\"`;]*)[`'\"`]"]
+  ],
+  "workspace.ignoredFolders": ["$HOME", "$HOME/.cargo/**", "$HOME/.rustup/**"]
+}
