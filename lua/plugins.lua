@@ -7,12 +7,13 @@ return {
 	-- Syntax
 	{
 		"nvim-treesitter/nvim-treesitter",
+    lazy = false,
+    build = ':TSUpdate',
 		init = function()
 			vim.opt.foldmethod = "expr"
 			vim.opt.foldexpr = "nvim_treesitter#foldexpr()"
 			vim.opt.foldenable = false
 		end,
-		main = "nvim-treesitter.configs",
 		opts = {
 			-- A list of parser names, or "all" (the five listed parsers should always be installed)
 			ensure_installed = { "lua", "vim", "vimdoc", "javascript", "typescript", "json" },
@@ -211,7 +212,7 @@ return {
 	},
 	{
 		"huggingface/llm.nvim",
-		enabled = true,
+		enabled = false,
 		cond = not vim.g.vscode,
 		opts = {
 			model = "hf.co/bartowski/Qwen2.5-Coder-1.5B-Instruct-GGUF:Q6_K_L",
